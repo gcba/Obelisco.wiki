@@ -4,15 +4,15 @@ Si hay algo que no queda claro o que no está en esta documentación, [creá un 
 :exclamation: **Este contenido está en desarrollo.** :exclamation:
 
 ## Guías de desarrollo
-- [Instalación](Instalación)
+- [Instalación](instalación)
 - [Lenguajes y frameworks](lenguajes-y-frameworks)
-- [Formato de código (linter)](formato-de-codigo)
-- [Configuración del proyecto](configuracion)
-- [Integración continua](integracion-continua)
-- [Publicación (npm)](publicacion)
+- [Formato de código (linter)](formato-de-código)
+- [Configuración del proyecto](configuración)
+- [Integración continua](integración-continua)
+- [Publicación (npm)](publicación)
 
 ## Procesos de trabajo
-- [Subir código al repositorio](subir-codigo)
+- [Subir código al repositorio](subir-código)
 - [Creación de un nuevo componente](nuevo-componente)
 - [Modificación de un componente existente](modificar-componente)
 
