@@ -13,7 +13,7 @@ Si hay algo que no queda claro o que no está en esta documentación, [creá un 
 
 ## Procesos de trabajo
 - [Subir código al repositorio](subir-código)
-- [Creación de un nuevo componente](nuevo-componente)
+- [Creación de un nuevo componente](creación-de-un-nuevo-componente)
 - [Modificación de un componente existente](modificar-componente)
 
 ## Formas de contribución
