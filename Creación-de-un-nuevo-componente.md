@@ -36,7 +36,7 @@ Para terminar con un código lindo y simple seguí estos pasos:
 
 Duplicá el archivo `_example.scss` que está en el directorio `src/sass/components/` con el nombre del componente nuevo.
 
-Tené en cuenta que **todos los nombres en el código de obelisco se escriben en inglés** para seguir la convención de Bootstrap. Además, el archivo debe comenzar con guion bajo, esto define que es un **archivo parcial** el cual va a ser importado en otro. Por ejemplo, para los botones el archivo es `src/sass/components/_buttons.scss`.
+Tené en cuenta que **todos los nombres en el código de obelisco se escriben en inglés** para seguir la convención de Bootstrap. Además, el archivo debe comenzar con guion bajo, esto lo define como un **archivo parcial** que va a ser importado en otro. Por ejemplo, para los botones el archivo es `src/sass/components/_buttons.scss`.
 
 ### B. Modificá las variables de Bootstrap
 
