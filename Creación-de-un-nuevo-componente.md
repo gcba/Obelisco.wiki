@@ -17,7 +17,7 @@ Es importante que al diseñar el componente tengamos presentes las necesidades d
 
 Una vez que entendemos las necesidades, tenemos que definir cómo se va a estructurar y comportar. Para esto es importante seguir los lineamientos de tamaños, espacios y colores definidos en los estándares.
 
-En el equipo de Experiencia Digital trabajamos con [Adobe XD](https://www.adobe.com/products/xd.html) para hacer este trabajo y nos basamos en las [fichas de componentes](fichas-de-componentes) para tener una estructura unificada.
+En el equipo de Experiencia Digital usamos [Adobe XD](https://www.adobe.com/products/xd.html) para hacer este trabajo y nos basamos en las [fichas de componentes](fichas-de-componentes) para tener una estructura unificada.
 
 Al estar basado en **Bootstrap 4**, el primer paso debe ser entender si alguno de los componentes ya existentes se ajustan a estas necesidades o debemos crear uno nuevo. De utilizar uno existe, especificarlo en las definiciones.
 
