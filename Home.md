@@ -4,7 +4,7 @@ Si hay algo que no queda claro o que no está en esta documentación, [creá un 
 :exclamation: **Este contenido está en desarrollo.** :exclamation:
 
 ## Guías de desarrollo
-- [Instalación](instalacion)
+- [Instalación](Instalación)
 - [Lenguajes y frameworks](lenguajes-y-frameworks)
 - [Formato de código (linter)](formato-de-codigo)
 - [Configuración del proyecto](configuracion)
