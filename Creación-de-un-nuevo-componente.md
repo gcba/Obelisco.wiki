@@ -11,7 +11,7 @@ Todos los componentes, por más pequeños o complejos que sean, deben estar pens
 
 Es importante que al diseñar el componente tengamos presentes las necesidades de los usuarios, tanto de quienes generan el contenido como de los que lo consumen.
 
-> Para 
+> Para documentarlas, te recomendamos escribirlas en el issue del componente.
 
 ## 2. Diseñar la solución
 
