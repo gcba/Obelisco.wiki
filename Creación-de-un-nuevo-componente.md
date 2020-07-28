@@ -1,7 +1,7 @@
 Los componentes en Obelisco se componen de dos partes en el código:
 
-1. **El css y javascript** del componente que van a definir cómo se ve y cómo se comporta.
-2. **Las historias** que definen los diferentes casos de uso y se usan como base en Storybook.
+1. **El css y javascript** que van a definir cómo se ve y cómo se comporta.
+2. **Las historias** que definen los diferentes estados escritos en HTML.
 
 Para lograr consistencia y optimizar el código del proyecto, recomendamos seguir los siguientes pasos al agregar nuevos componentes.
 
