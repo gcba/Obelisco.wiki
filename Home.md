@@ -6,8 +6,8 @@ Si hay algo que no queda claro o que no está en esta documentación, [creá un 
 ## Guías de desarrollo
 - [Instalación](instalación)
 - [Lenguajes y frameworks](lenguajes-y-frameworks)
-- [Formato de código (linter)](formato-de-código)
-- [Configuración del proyecto](configuración-del-proyecto)
+- [[pendiente]Formato de código (linter)](formato-de-código)
+- [[pendiente]Configuración del proyecto](configuración-del-proyecto)
 - [Integración continua](integración-continua)
 - [Publicación (npm)](publicación)
 
