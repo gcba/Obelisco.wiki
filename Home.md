@@ -7,14 +7,14 @@ Si hay algo que no queda claro o que no está en esta documentación, [creá un 
 - [Instalación](instalación)
 - [Lenguajes y frameworks](lenguajes-y-frameworks)
 - [Formato de código (linter)](formato-de-código)
-- [Configuración del proyecto](configuración)
+- [Configuración del proyecto](configuración-del-proyecto)
 - [Integración continua](integración-continua)
 - [Publicación (npm)](publicación)
 
 ## Procesos de trabajo
-- [Subir código al repositorio](subir-código)
+- [Subir código al repositorio](subir-código-al-repositorio)
 - [Creación de un nuevo componente](creación-de-un-nuevo-componente)
-- [Modificación de un componente existente](modificar-componente)
+- [Modificación de un componente existente](modificación-de-un-componente-existente)
 
 ## Formas de contribución
 - [Pedir un caso de uso nuevo](https://github.com/gcba/Obelisco/blob/master/CONTRIBUTING.md#1-pedir-un-caso-de-uso-nuevo)
