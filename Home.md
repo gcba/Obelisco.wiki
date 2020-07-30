@@ -4,12 +4,12 @@ Si hay algo que no queda claro o que no está en esta documentación, [creá un 
 :exclamation: **Este contenido está en desarrollo.** :exclamation:
 
 ## Guías de desarrollo
-- 📁&nbsp; [Instalación](instalación)
-- 📦&nbsp; [Lenguajes y frameworks](lenguajes-y-frameworks)
-- 💅&nbsp; [Formato de código (linter)](formato-de-código)
-- 🔧&nbsp; [Configuración del proyecto](configuración-del-proyecto) [pendiente]
-- 🚋&nbsp; [Integración continua](integración-continua)
-- 🚀&nbsp; [Versionado y publicaciónen npm](versionado-y-publicación)
+- [Instalación](instalación)
+- [Lenguajes y frameworks](lenguajes-y-frameworks)
+- [Formato de código (linter)](formato-de-código)
+- [Configuración del proyecto](configuración-del-proyecto) (pendiente)
+- [Integración continua](integración-continua)
+- [Versionado y publicaciónen npm](versionado-y-publicación)
 
 ## Procesos de trabajo
 - [Subir código al repositorio](subir-código-al-repositorio)
