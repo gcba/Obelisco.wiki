@@ -7,7 +7,7 @@ Si hay algo que no queda claro o que no está en esta documentación, [creá un 
 - [Formato de código (linter)](formato-de-código)
 - [Configuración del proyecto](configuración-del-proyecto) (pendiente)
 - [Integración continua](integración-continua)
-- [Versionado y publicaciónen npm](versionado-y-publicación)
+- [Versionado y publicación en npm](versionado-y-publicación)
 
 ## Procesos de trabajo
 - [Subir código al repositorio](subir-código-al-repositorio)
