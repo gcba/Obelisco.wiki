@@ -1,0 +1,1 @@
+Si hay algo de esta página que no queda claro o te gustaría modificarlo, [dejanos tu comentario](https://github.com/gcba/estandares/issues/new?labels=documentaci%C3%B3n,pedido).
