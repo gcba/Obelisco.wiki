@@ -7,7 +7,7 @@ Si hay algo que no queda claro o que no está en esta documentación, [creá un 
 - 📁&nbsp; [Instalación](instalación)
 - 📦&nbsp; [Lenguajes y frameworks](lenguajes-y-frameworks)
 - 💅&nbsp; [Formato de código (linter)](formato-de-código)
-- 🔧&nbsp; [pendiente] [Configuración del proyecto](configuración-del-proyecto)
+- 🔧&nbsp; [Configuración del proyecto](configuración-del-proyecto) [pendiente]
 - 🚋&nbsp; [Integración continua](integración-continua)
 - 🚀&nbsp; [Versionado y publicaciónen npm](versionado-y-publicación)
 
