@@ -5,7 +5,7 @@ Si hay algo que no queda claro o que no está en esta documentación, [creá un 
 - [Instalación](instalación)
 - [Lenguajes y frameworks](lenguajes-y-frameworks)
 - [Formato de código (linter)](formato-de-código)
-- [Configuración del proyecto](configuración-del-proyecto) (pendiente)
+- [Configuración del proyecto](configuración-del-proyecto)
 - [Integración continua](integración-continua)
 - [Versionado y publicación en npm](versionado-y-publicación)
 
