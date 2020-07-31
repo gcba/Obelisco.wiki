@@ -10,7 +10,7 @@ Cada vez que se genera un nuevo PR, se corren los siguientes chequeos automátic
 
 Con cada commit a la rama del PR, se vuelven a correr los tests y se actualizan las validaciones.
 
-## Al hacer un merge o commit a master
+## Al hacer un merge o commit en la rama master
 Cuando el PR está aprobado y se aplican los cambios en la rama principal, se corre el siguiente proceso:
 
 1. Corrobora el formato del código con el **linter**.
