@@ -1,8 +1,8 @@
-Dentro del proyecto, tenemos varias configuraciones de las herramientas que utilizamos.
+Dentro del proyecto, tenemos varios archivos para configurar las herramientas que utilizamos.
 
-## Package.json
+## Npm
 
-Este archivo sirve para definir el nombre del paquete que se publica en [npm](http://npmjs.com/), las dependencias de otras librerías y diferentes scripts definidos para correr las pruebas, los linters o generar los archivos compilados.
+El archivo `package.json` sirve para definir el nombre del paquete que se publica en [npm](http://npmjs.com/), las dependencias de otras librerías y diferentes scripts definidos para correr las pruebas, los linters o generar los archivos compilados.
 
 ## Storybook
 
