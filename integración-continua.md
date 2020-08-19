@@ -16,8 +16,5 @@ Cuando el PR está aprobado y se aplican los cambios en la rama principal, se co
 1. Corrobora el formato del código con el **linter**.
 2. Corre las pruebas automáticas de **chromatic** para chequear que los cambios estén aprobados.
 3. Genera el build de la nueva versión.
-4. Publica los cambios en [github pages](https://gcba.github.io/Obelisco/?path=/story/*).
-
-**Pasos que faltan agregar**:
-
-5. Publicación a npm de la nueva versión.
+4. Publica los cambios en [la web pública](https://gcba.github.io/Obelisco/).
+5. Si hay cambios, define el nuevo número de versión y lo [publica a npm](versionado-y-publicación).
