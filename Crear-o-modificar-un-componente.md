@@ -74,7 +74,7 @@ Dentro de la carpeta creamos un archivo con el nombre del componente y extensió
 
 ### Componente
 
-Como explicamos antes, las historias pueden estar basadas en HTML estático o usar un **componente de React**.
+Como explicamos antes, las historias pueden estar basadas solamente en HTML o usar un **componente de React**.
 Recomendamos este último cuando un mismo componente tiene varios aspectos que lo hacen cambiar de diferentes formas, por ejemplo los botones que tienen diferentes tipos (primario, secundario, error), tamaños y estados.
 
 > ❗ Los componentes que armamos con **React** en Obelisco son solamente para **ser representados en las historias** y **no deben ser usados en un proyecto real**.
