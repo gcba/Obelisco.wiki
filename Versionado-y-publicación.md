@@ -1,5 +1,7 @@
 [![Versión de Obelisco en npm](https://img.shields.io/npm/v/@gcba/obelisco?label=Obelisco%20en%20npm&logo=npm)](https://www.npmjs.com/package/@gcba/obelisco)
 
+Obelisco se publica automáticamente a [npm](https://www.npmjs.com/package/@gcba/obelisco) cada vez que se sube un nuevo cambio.
+
 Para el manejo de versiones usamos [semantic release](https://github.com/semantic-release/semantic-release).
 Esto nos permite olvidarnos de definir las versiones y remueve la discreción de las emociones humanas, siguiendo estrictamente la especificación del [versionado semántico](https://semver.org/).
 
