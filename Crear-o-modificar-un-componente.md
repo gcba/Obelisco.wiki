@@ -18,9 +18,9 @@ Es importante que al diseñar el componente tengamos presentes las necesidades d
 
 Una vez que entendemos las necesidades, tenemos que definir cómo se va a estructurar y comportar. Para esto es importante seguir los lineamientos de tamaños, espacios y colores definidos en los estándares.
 
-En el equipo de Experiencia Digital usamos [Adobe XD](https://www.adobe.com/products/xd.html) para hacer este trabajo y nos basamos en las [fichas de componentes](fichas-de-componentes) para tener una estructura unificada.
+En el equipo de Experiencia Digital usamos [Adobe XD](https://www.adobe.com/products/xd.html) para hacer este trabajo y nos basamos en las [fichas de componentes](https://gcba.github.io/estandares/componentes/web/) para tener una estructura unificada.
 
-Al estar basado en **Bootstrap 4**, el primer paso debe ser entender si alguno de los componentes ya existentes se ajustan a estas necesidades o debemos crear uno nuevo. De utilizar uno existe, especificarlo en las definiciones.
+Al estar basado en [Bootstrap 4](https://getbootstrap.com/docs/4.6/getting-started/introduction/), el primer paso debe ser entender si alguno de los componentes ya existentes se ajustan a estas necesidades o debemos crear uno nuevo. De utilizar uno existe, especificarlo en las definiciones.
 
 ## Implementar el código
 
@@ -60,7 +60,7 @@ Solamente si con los dos pasos anteriores todavía quedan cosas que no se ajusta
 
 ## Agregar las historias de Storybook
 
-Para poder representar el componente en Storybook, necesitamos identificar los diferentes estados o formas que tiene y generar una historia para cada uno.
+Para poder representar el componente en [Storybook](https://storybook.js.org/), necesitamos identificar los diferentes estados o formas que tiene y generar una historia para cada uno.
 
 Las historias son funciones que devuelven un elemento JSX, el cual va a ser renderizado. Se pueden usar tanto componentes de React como elementos HTML estáticos.
 
@@ -70,7 +70,7 @@ Para cada componente vamos a crear una carpeta en `src/components` con el nombre
 
 Dentro de la carpeta creamos un archivo con el nombre del componente y extensión `.stories.tsx`, donde vamos a definilas historias de Storybook. Podemos basarnos en [el ejemplo que tenemos en el repositorio](https://github.com/gcba/Obelisco/tree/master/src/components/Example).
 
-[El archivo de ejemplo para las historias](https://github.com/gcba/Obelisco/blob/master/src/components/Example/Example.stories.tsx.) explica las diferentes secciones, qué paquetes importar y cómo definir las diferentes historias. Si copiamos este mismo archivo y lo renombramos, tener en cuenta de eliminar el punto al final de la extención.
+[El archivo de ejemplo para las historias](https://github.com/gcba/Obelisco/blob/master/src/components/Example/Example.stories.tsx.not) explica las diferentes secciones, qué paquetes importar y cómo definir las diferentes historias. Si copiamos este mismo archivo y lo renombramos, tener en cuenta de eliminar el punto al final de la extención.
 
 ### Componente
 
