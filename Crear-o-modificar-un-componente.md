@@ -22,7 +22,7 @@ En el equipo de Experiencia Digital usamos [Adobe XD](https://www.adobe.com/prod
 
 Al estar basado en [Bootstrap 4](https://getbootstrap.com/docs/4.6/getting-started/introduction/), el primer paso debe ser entender si alguno de los componentes ya existentes se ajustan a estas necesidades o debemos crear uno nuevo. De utilizar uno existe, especificarlo en las definiciones.
 
-## Implementar el código para los estilos
+## Implementar el código
 
 Partiendo de las definiciones, vamos a generar el código necesario para este nuevo componente.
 Si nos basamos en uno de Bootstrap, lo que vamos a hacer es importar esos estilos y hacer las modificaciones necesarias.
@@ -57,27 +57,6 @@ Por ejemplo, cada color de los botones se define con el mixin [`button-variant`]
 Esta muchas veces es la solución más fácil, pero generalmente terminamos con mucho código que define los mismos parámetros varias veces.
 
 Solamente si con los dos pasos anteriores todavía quedan cosas que no se ajustan a lo que queremos, vamos a agregar el código css necesario para terminar con los ajustes del componente.
-
-## Implementar el código para la funcionalidad
-
-Para en la mayoria de los casos vamos a depender de la funcionalidad de nos provee `bootstrap`, en ciertos casos, esta funcionalidad no aparece o no nos convence del 100% entonces habra que agregar una funcionalidad extra.
-
-### Archivo para la funcionalidad
-
-El archivo `obelisco.ts` que está en el directorio `src/js/`, es donde se encuentra toda la funcionalidad extra para obelisco.
-
-## ¿Como se mide lafuncionalidad?
-
-Una vez que el DOM este completamente cargado, vamos a medir la funcionalidad a base de clicks.
-
-
-Podremos crear validaciones para saber a que elemento queremos hacer referencia, agregando un dataset en el html o simplemente con el nombre de su clase.
-Que hay que tener en cuenta al momento de crear una nueva funcionalidad?
-
-* Una vez que se termina la funcionalidad nueva hay que generar el build con el siguiente comando `npm run build:typescript` y probarlo con cualquier framework.
-* Hay que estar seguro de que hagamos las validaciones para casos multiples y no solo para un unico caso, es decir, no podemos hacer una validacion si hay varios elementos html que contengan la misma clase de css o el mismo dataset.
-* Nunca buscar, id, dataset por clase sin antes de hacer la validacion.
-* Utilizamos funciones para que resulte mas prolijo a la hora de comprender el codigo.
 
 ## Agregar las historias de Storybook
 
